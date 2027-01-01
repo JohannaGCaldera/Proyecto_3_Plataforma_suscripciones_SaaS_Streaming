@@ -83,8 +83,7 @@ Analítica Avanzada:
 
 Evalúa la supervivencia de clientes hasta el mes 12 mediante mapa de calor, los movimientos de Expansion Revenue, la brecha porcentual entre tarifas y la regla de Pareto (80/20).
 
-
-
+![Retencion, Cohortes y Comparativa de palnes](power_bi/1.png)
 
 ### Métricas Demográficas
 
@@ -118,6 +117,7 @@ Identifica en qué tramos del calendario (inicio, quincena, fin o resto de mes) 
 Cruza las tasas de cancelación por plan y dispositivo con el volumen de transacciones exitosas vs. fallidas (92,9 % vs. 7,1 %) por país para detectar puntos de fuga evitables.
 
 ![Churn y Analisis de Pagos](power_bi/6.png)
+![Churn y Analisis de Pagos](power_bi/6a.png)
 
 ## Archivos del Repositorio
 
