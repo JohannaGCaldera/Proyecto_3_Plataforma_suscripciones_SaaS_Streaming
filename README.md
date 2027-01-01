@@ -79,29 +79,45 @@ Analítica Avanzada:
 ## Vista Previa del Dashboard (Power BI)
 
 
-1. Retención, Cohortes y Comparativa de Planes
+ ### Retención, Cohortes y Comparativa de Planes
 
-	Evalúa la supervivencia de clientes hasta el mes 12 mediante mapa de calor, los movimientos de Expansion Revenue, la brecha porcentual entre tarifas y la regla de Pareto (80/20).
+Evalúa la supervivencia de clientes hasta el mes 12 mediante mapa de calor, los movimientos de Expansion Revenue, la brecha porcentual entre tarifas y la regla de Pareto (80/20).
 
-2. Métricas Demográficas
 
-	Analiza la distribución geográfica global, los grupos etarios predominantes (edad media de 48,26 años) y el uso de dispositivos (Mobile, Desktop, Tablet) en los 10 mercados principales.
 
-3. Análisis de Ingresos y MRR
 
-	Desglosa la composición de ingresos por país y plan, el Top 20 de clientes por LTV acumulado y la evolución mensual del MRR (2024–2026).
+### Métricas Demográficas
 
-4. Análisis de Registros, Modelo RFM y Time-to-Value
+Analiza la distribución geográfica global, los grupos etarios predominantes (edad media de 48,26 años) y el uso de dispositivos (Mobile, Desktop, Tablet) en los 10 mercados principales.
 
-	Combina la estacionalidad mensual de registros, la recencia de pagos, los días promedio hasta la primera suscripción por país y el contraste entre frecuencia de pago e ingresos acumulados.
+![Metricas demograficas](power_bi/2.png)
 
-5. Rendimiento de Altas y Cobros por Momento del Mes
+### Análisis de Ingresos y MRR
 
-	Identifica en qué tramos del calendario (inicio, quincena, fin o resto de mes) se maximiza la tasa de éxito de cobros y la retención de nuevas altas, junto con los KPIs de recuperación de pagos.
+Desglosa la composición de ingresos por país y plan, el Top 20 de clientes por LTV acumulado y la evolución mensual del MRR (2024–2026).
 
-6. Churn y Análisis de Pagos
+![Analisis Ingresos](power_bi/3.png)
 
-	Cruza las tasas de cancelación por plan y dispositivo con el volumen de transacciones exitosas vs. fallidas (92,9 % vs. 7,1 %) por país para detectar puntos de fuga evitables.
+### Análisis de Registros, Modelo RFM y Time-to-Value
+
+Combina la estacionalidad mensual de registros, la recencia de pagos, los días promedio hasta la primera suscripción por país y el contraste entre frecuencia de pago e ingresos acumulados.
+
+
+![Analisis registro](power_bi/4.png)
+
+### Rendimiento de Altas y Cobros por Momento del Mes
+
+Identifica en qué tramos del calendario (inicio, quincena, fin o resto de mes) se maximiza la tasa de éxito de cobros y la retención de nuevas altas, junto con los KPIs de recuperación de pagos.
+
+![Rendimientos de Alta y Cobros ](power_bi/5.png)
+
+![Rendimientos de Alta y Cobros ](power_bi/5a.png)
+
+### Churn y Análisis de Pagos
+
+Cruza las tasas de cancelación por plan y dispositivo con el volumen de transacciones exitosas vs. fallidas (92,9 % vs. 7,1 %) por país para detectar puntos de fuga evitables.
+
+![Churn y Analisis de Pagos](power_bi/6.png)
 
 ## Archivos del Repositorio
 
